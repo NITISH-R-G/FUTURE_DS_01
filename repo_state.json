@@ -1,20 +1,20 @@
 {
   "files": [
-    "repo_state.json",
     "knowledge_graph.json",
-    "README.md",
     "TASK 1.pbix",
+    "README.md",
+    "repo_state.json",
     "docs/developer/onboarding.md",
-    "docs/diagrams/interactive_map.html",
     "docs/diagrams/architecture.mmd",
+    "docs/diagrams/interactive_map.html",
     "docs/diagrams/data_flow.mmd",
     "docs/diagrams/dependencies.mmd",
-    "scripts/automation/requirements.txt",
-    "scripts/automation/update_readme.py",
     "scripts/automation/knowledge_graph.py",
-    "scripts/automation/analyze_repository.py",
+    "scripts/automation/generate_diagrams.py",
+    "scripts/automation/requirements.txt",
     "scripts/automation/ai_agent.py",
-    "scripts/automation/generate_diagrams.py"
+    "scripts/automation/analyze_repository.py",
+    "scripts/automation/update_readme.py"
   ],
   "directories": [
     "docs",
@@ -25,12 +25,12 @@
   ],
   "languages": {
     ".json": 2,
-    ".md": 2,
     ".pbix": 1,
-    ".html": 1,
+    ".md": 2,
     ".mmd": 3,
-    ".txt": 1,
-    ".py": 5
+    ".html": 1,
+    ".py": 5,
+    ".txt": 1
   },
   "frameworks": [],
   "databases": [],
