@@ -9,11 +9,11 @@
     },
     {
       "type": "file",
-      "id": "docs/diagrams/architecture.mmd"
+      "id": "docs/diagrams/interactive_map.html"
     },
     {
       "type": "file",
-      "id": "docs/diagrams/dependencies.mmd"
+      "id": "docs/diagrams/architecture.mmd"
     },
     {
       "type": "file",
@@ -21,11 +21,15 @@
     },
     {
       "type": "file",
-      "id": "docs/diagrams/interactive_map.html"
+      "id": "docs/diagrams/dependencies.mmd"
     },
     {
       "type": "file",
-      "id": "scripts/automation/generate_diagrams.py"
+      "id": "scripts/automation/requirements.txt"
+    },
+    {
+      "type": "file",
+      "id": "scripts/automation/update_readme.py"
     },
     {
       "type": "module",
@@ -34,6 +38,10 @@
     {
       "type": "module",
       "id": "os"
+    },
+    {
+      "type": "module",
+      "id": "datetime"
     },
     {
       "type": "file",
@@ -49,11 +57,11 @@
     },
     {
       "type": "file",
-      "id": "scripts/automation/update_readme.py"
+      "id": "scripts/automation/analyze_repository.py"
     },
     {
       "type": "module",
-      "id": "datetime"
+      "id": "re"
     },
     {
       "type": "file",
@@ -73,27 +81,24 @@
     },
     {
       "type": "file",
-      "id": "scripts/automation/analyze_repository.py"
-    },
-    {
-      "type": "module",
-      "id": "re"
-    },
-    {
-      "type": "file",
-      "id": "scripts/automation/requirements.txt"
+      "id": "scripts/automation/generate_diagrams.py"
     }
   ],
   "links": [
     {
       "relation": "imports",
-      "source": "scripts/automation/generate_diagrams.py",
+      "source": "scripts/automation/update_readme.py",
       "target": "json"
     },
     {
       "relation": "imports",
-      "source": "scripts/automation/generate_diagrams.py",
+      "source": "scripts/automation/update_readme.py",
       "target": "os"
+    },
+    {
+      "relation": "imports",
+      "source": "scripts/automation/update_readme.py",
+      "target": "datetime"
     },
     {
       "relation": "imports",
@@ -117,18 +122,23 @@
     },
     {
       "relation": "imports",
-      "source": "scripts/automation/update_readme.py",
-      "target": "json"
-    },
-    {
-      "relation": "imports",
-      "source": "scripts/automation/update_readme.py",
+      "source": "scripts/automation/analyze_repository.py",
       "target": "os"
     },
     {
       "relation": "imports",
-      "source": "scripts/automation/update_readme.py",
-      "target": "datetime"
+      "source": "scripts/automation/analyze_repository.py",
+      "target": "json"
+    },
+    {
+      "relation": "imports",
+      "source": "scripts/automation/analyze_repository.py",
+      "target": "fnmatch"
+    },
+    {
+      "relation": "imports",
+      "source": "scripts/automation/analyze_repository.py",
+      "target": "re"
     },
     {
       "relation": "imports",
@@ -157,23 +167,13 @@
     },
     {
       "relation": "imports",
-      "source": "scripts/automation/analyze_repository.py",
-      "target": "os"
-    },
-    {
-      "relation": "imports",
-      "source": "scripts/automation/analyze_repository.py",
+      "source": "scripts/automation/generate_diagrams.py",
       "target": "json"
     },
     {
       "relation": "imports",
-      "source": "scripts/automation/analyze_repository.py",
-      "target": "fnmatch"
-    },
-    {
-      "relation": "imports",
-      "source": "scripts/automation/analyze_repository.py",
-      "target": "re"
+      "source": "scripts/automation/generate_diagrams.py",
+      "target": "os"
     }
   ]
 }
